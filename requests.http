@@ -1,0 +1,23 @@
+# Buka dengan ekstensi "REST Client" di VS Code, lalu klik "Send Request".
+@base = http://127.0.0.1:3000
+
+### Buat todo
+POST {{base}}/todos
+Content-Type: application/json
+
+{ "title": "Belajar Axum" }
+
+### Daftar semua todo
+GET {{base}}/todos
+
+### Ambil satu todo
+GET {{base}}/todos/1
+
+### Ubah todo (semua field opsional)
+PATCH {{base}}/todos/1
+Content-Type: application/json
+
+{ "completed": true }
+
+### Hapus todo
+DELETE {{base}}/todos/1
